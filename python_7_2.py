@@ -1,10 +1,12 @@
 import os
 import requests
 
+from dotenv import load_dotenv
+
 from constants import BASE_URL
 
-
-api_key = os.getenv("OPENWEATHER_API_KEY", "API_KEY")
+load_dotenv() 
+api_key = os.getenv("OPENWEATHER_API_KEY")
 
 
 
@@ -14,7 +16,7 @@ def get_weather(city: str) -> None:
 
     params = {
         "q": city,
-        "appid": API_KEY,
+        "appid": api_key,
         "units": "metric",
         "lang": "ru",
     }
