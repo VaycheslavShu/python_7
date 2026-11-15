@@ -1,10 +1,10 @@
 import os
 import requests
 
-from constants import BASE_URL, API_KEY
+from constants import BASE_URL
 
 
-api_key = os.getenv("OPENWEATHER_API_KEY", API_KEY)
+api_key = os.getenv("OPENWEATHER_API_KEY", "API_KEY")
 
 
 
